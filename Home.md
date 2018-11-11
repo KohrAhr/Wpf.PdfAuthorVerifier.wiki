@@ -27,3 +27,4 @@ This tool could help to resolve:
 
 + многопоточный поиск файлов и многопоточный анализ файлов
 
++ Search in DataGrid
