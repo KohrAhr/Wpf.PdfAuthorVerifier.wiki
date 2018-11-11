@@ -3,6 +3,7 @@ Welcome to the Wpf.PdfAuthorVerifier wiki!
 Application checking all PDF files are display information about creator (author).
 
 **#1 -- Possible issue -- name of author not removed**
+
 **#2 -- Date of modification lower than date of creation**
 
 ![Application sample](http://1click.lv/github/pdfauthorverifier/pdfauditresult.png)
