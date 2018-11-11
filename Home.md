@@ -1,6 +1,8 @@
 Welcome to the Wpf.PdfAuthorVerifier wiki!
 
-Application checking all PDF files are display information about creator (author).
+Application checking all PDF files and display information about creator/author.
+
+This tool could help to resolve:
 
 **#1 -- Possible issue -- name of author not removed**
 
